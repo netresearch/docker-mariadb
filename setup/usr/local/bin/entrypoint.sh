@@ -8,7 +8,7 @@ if [ ! -z "$DATABASE_MODE" ] && [ "$DATABASE_MODE" != "IGNORE" ]; then
         if [ -d "/srv/database" ] && [ "$(ls -A /srv/database/mysql)" ]; then
             echo "Copy preconfigured database into /var/lib/mysql"
             rm -Rf /var/lib/mysql/*
-            cp -r /srv/database/* /var/lib/mysql
+            cp -R /srv/database/* /var/lib/mysql
         fi
     fi
 
